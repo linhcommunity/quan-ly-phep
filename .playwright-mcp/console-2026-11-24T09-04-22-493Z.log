@@ -1,0 +1,43 @@
+[   47834ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:5176/@vite/client:1078
+[   77545ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5176/api/quannhan/98?nam=2026:1
+[   77547ms] TypeError: Failed to fetch
+    at request (http://127.0.0.1:5176/src/lib/api.ts:14:20)
+    at Object.getChiTietQuanNhan (http://127.0.0.1:5176/src/lib/api.ts:28:35)
+    at xemChiTiet (http://127.0.0.1:5176/src/components/QuanNhanManager.svelte:550:53)
+    at HTMLButtonElement.click_1 (http://127.0.0.1:5176/src/components/QuanNhanManager.svelte:1366:13)
+    at HTMLDivElement.handle_event_propagation (http://127.0.0.1:5176/node_modules/.vite/deps/events-DxPUOQGd.js?v=ab604540:405:103)
+[   79037ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5176/api/quannhan/98?nam=2026:1
+[   79040ms] TypeError: Failed to fetch
+    at request (http://127.0.0.1:5176/src/lib/api.ts:14:20)
+    at Object.getChiTietQuanNhan (http://127.0.0.1:5176/src/lib/api.ts:28:35)
+    at xemChiTiet (http://127.0.0.1:5176/src/components/QuanNhanManager.svelte:550:53)
+    at HTMLButtonElement.click_1 (http://127.0.0.1:5176/src/components/QuanNhanManager.svelte:1366:13)
+    at HTMLDivElement.handle_event_propagation (http://127.0.0.1:5176/node_modules/.vite/deps/events-DxPUOQGd.js?v=ab604540:405:103)
+[   80524ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5176/api/quannhan/98?nam=2026:1
+[   80525ms] TypeError: Failed to fetch
+    at request (http://127.0.0.1:5176/src/lib/api.ts:14:20)
+    at Object.getChiTietQuanNhan (http://127.0.0.1:5176/src/lib/api.ts:28:35)
+    at xemChiTiet (http://127.0.0.1:5176/src/components/QuanNhanManager.svelte:550:53)
+    at HTMLButtonElement.click_1 (http://127.0.0.1:5176/src/components/QuanNhanManager.svelte:1366:13)
+    at HTMLDivElement.handle_event_propagation (http://127.0.0.1:5176/node_modules/.vite/deps/events-DxPUOQGd.js?v=ab604540:405:103)
+[   81126ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5176/api/quannhan/98?nam=2026:1
+[   81129ms] TypeError: Failed to fetch
+    at request (http://127.0.0.1:5176/src/lib/api.ts:14:20)
+    at Object.getChiTietQuanNhan (http://127.0.0.1:5176/src/lib/api.ts:28:35)
+    at xemChiTiet (http://127.0.0.1:5176/src/components/QuanNhanManager.svelte:550:53)
+    at HTMLButtonElement.click_1 (http://127.0.0.1:5176/src/components/QuanNhanManager.svelte:1366:13)
+    at HTMLDivElement.handle_event_propagation (http://127.0.0.1:5176/node_modules/.vite/deps/events-DxPUOQGd.js?v=ab604540:405:103)
+[   81317ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5176/api/quannhan/98?nam=2026:1
+[   81320ms] TypeError: Failed to fetch
+    at request (http://127.0.0.1:5176/src/lib/api.ts:14:20)
+    at Object.getChiTietQuanNhan (http://127.0.0.1:5176/src/lib/api.ts:28:35)
+    at xemChiTiet (http://127.0.0.1:5176/src/components/QuanNhanManager.svelte:550:53)
+    at HTMLButtonElement.click_1 (http://127.0.0.1:5176/src/components/QuanNhanManager.svelte:1366:13)
+    at HTMLDivElement.handle_event_propagation (http://127.0.0.1:5176/node_modules/.vite/deps/events-DxPUOQGd.js?v=ab604540:405:103)
+[   81518ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:5176/api/quannhan/98?nam=2026:1
+[   81522ms] TypeError: Failed to fetch
+    at request (http://127.0.0.1:5176/src/lib/api.ts:14:20)
+    at Object.getChiTietQuanNhan (http://127.0.0.1:5176/src/lib/api.ts:28:35)
+    at xemChiTiet (http://127.0.0.1:5176/src/components/QuanNhanManager.svelte:550:53)
+    at HTMLButtonElement.click_1 (http://127.0.0.1:5176/src/components/QuanNhanManager.svelte:1366:13)
+    at HTMLDivElement.handle_event_propagation (http://127.0.0.1:5176/node_modules/.vite/deps/events-DxPUOQGd.js?v=ab604540:405:103)

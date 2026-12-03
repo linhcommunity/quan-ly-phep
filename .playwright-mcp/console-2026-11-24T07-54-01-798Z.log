@@ -1,0 +1,7 @@
+[   36406ms] [LOG] [vite] server connection lost. Polling for restart... @ http://192.168.100.38:5174/@vite/client:1078
+[  703155ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://192.168.100.38:5174/api/kynghi:1
+[  703156ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://192.168.100.38:5174/api/bophan:1
+[  705077ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://192.168.100.38:5174/api/gantt?tu_ngay=2026-11-01&den_ngay=2026-11-30&don_vi=:1
+[  738511ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://192.168.100.38:5174/api/quannhan?don_vi=:1
+[  738512ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://192.168.100.38:5174/api/bophan:1
+[  738512ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://192.168.100.38:5174/api/tinh:1

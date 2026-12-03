@@ -1,0 +1,536 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: Inter, "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  --spacing: 0.25rem;
+
+  --color-slate-50: #f6f9fc;
+  --color-slate-100: #eef2f7;
+  --color-slate-200: #e3e8ef;
+  --color-slate-300: #cdd5df;
+  --color-slate-400: #9aa5b1;
+  --color-slate-500: #697386;
+  --color-slate-600: #4f5b69;
+  --color-slate-700: #354254;
+  --color-slate-800: #243b53;
+  --color-slate-900: #0a2540;
+
+  --color-blue-50: #f5f7ff;
+  --color-blue-100: #e6e9ff;
+  --color-blue-200: #c6cbff;
+  --color-blue-300: #a0a5ff;
+  --color-blue-400: #7a7cff;
+  --color-blue-500: #635bff;
+  --color-blue-600: #5851ea;
+  --color-blue-700: #473fca;
+  --color-blue-800: #352d9c;
+  --color-blue-900: #251f70;
+
+  --color-amber-50: #fff9eb;
+  --color-amber-100: #fef0c7;
+  --color-amber-200: #fbdc8c;
+  --color-amber-300: #f8c64d;
+  --color-amber-400: #e8aa26;
+  --color-amber-500: #c9911a;
+  --color-amber-600: #a97412;
+  --color-amber-700: #83580e;
+  --color-amber-800: #62420d;
+  --color-amber-900: #4b330f;
+
+  --color-emerald-50: #eafaf5;
+  --color-emerald-100: #d3f5e8;
+  --color-emerald-200: #a6e8d0;
+  --color-emerald-300: #79d8b7;
+  --color-emerald-400: #45c797;
+  --color-emerald-500: #13aa70;
+  --color-emerald-600: #098957;
+  --color-emerald-700: #096b46;
+  --color-emerald-800: #07563a;
+  --color-emerald-900: #063f2e;
+
+  --color-red-50: #fff1f0;
+  --color-red-100: #ffe1df;
+  --color-red-200: #ffc4c0;
+  --color-red-300: #ff9a93;
+  --color-red-400: #fa7068;
+  --color-red-500: #e25952;
+  --color-red-600: #c43f37;
+  --color-red-700: #a52e27;
+  --color-red-800: #82231f;
+  --color-red-900: #651d1a;
+
+  --color-indigo-600: #5851ea;
+  --color-indigo-700: #473fca;
+  --color-purple-100: #e6e9ff;
+  --color-purple-800: #352d9c;
+  --background: #ffffff;
+  --foreground: #0a2540;
+  --muted: #697386;
+  --muted-background: #f6f9fc;
+  --primary: #635bff;
+  --primary-hover: #5851ea;
+  --border: #e3e8ef;
+  --ring: #635bff;
+  --radius: 8px;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+
+  font-family: var(--font-sans);
+  color: var(--foreground);
+  background: var(--muted-background);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 360px;
+  min-height: 100vh;
+  margin: 0;
+  color: var(--foreground);
+  background: var(--muted-background);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+button:not(:disabled),
+[role="button"]:not(:disabled) {
+  cursor: pointer;
+}
+
+input,
+select,
+textarea {
+  border-color: var(--border);
+  color: var(--foreground);
+  transition:
+    border-color 140ms ease,
+    box-shadow 140ms ease,
+    background-color 140ms ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--primary);
+  outline: 0;
+  box-shadow: 0 0 0 3px rgb(99 91 255 / 14%);
+}
+
+button:focus-visible,
+a:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+table {
+  border-color: var(--border);
+}
+
+.shadow {
+  box-shadow: 0 1px 3px rgb(10 37 64 / 8%);
+}
+
+.shadow-xl {
+  box-shadow: 0 18px 48px rgb(10 37 64 / 18%);
+}
+
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  background: var(--muted-background);
+}
+
+.app-header {
+  position: sticky;
+  z-index: 40;
+  top: 0;
+  background: var(--background);
+  border-bottom: 1px solid var(--border);
+}
+
+.app-topbar,
+.app-nav {
+  width: min(100% - 48px, 1440px);
+  margin: 0 auto;
+}
+
+.app-topbar {
+  display: flex;
+  min-height: 64px;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.app-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: inherit;
+  text-decoration: none;
+}
+
+.brand-mark {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 9px;
+  background: var(--primary);
+  color: white;
+  font-size: 17px;
+  font-weight: 750;
+  letter-spacing: -0.06em;
+}
+
+.brand-copy {
+  display: grid;
+  gap: 1px;
+}
+
+.brand-overline {
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.brand-name {
+  font-size: 15px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.role-control {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.role-control select {
+  min-height: 34px;
+  padding: 0 30px 0 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background-color: white;
+  color: var(--foreground);
+  font-size: 12px;
+  font-weight: 550;
+}
+
+.app-nav {
+  display: flex;
+  min-height: 42px;
+  align-items: stretch;
+  gap: var(--space-6);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.app-nav::-webkit-scrollbar {
+  display: none;
+}
+
+.app-nav button {
+  flex: 0 0 auto;
+  padding: 0 2px 10px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: #697386;
+  font-size: 13px;
+  font-weight: 550;
+  transition:
+    color 140ms ease,
+    border-color 140ms ease;
+}
+
+.app-nav button:hover {
+  color: var(--foreground);
+}
+
+.app-nav button.active {
+  border-bottom-color: var(--primary);
+  color: var(--primary);
+  font-weight: 650;
+}
+
+.app-main {
+  width: min(100% - 48px, 1440px);
+  margin: 0 auto;
+  padding: 28px 0 48px;
+  flex: 1;
+}
+
+.period-panel {
+  padding: 22px 24px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--background);
+  box-shadow: 0 1px 3px rgb(10 37 64 / 5%);
+}
+
+.period-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.period-metric {
+  display: flex;
+  min-height: 34px;
+  align-items: baseline;
+  gap: 9px;
+  padding: 0 16px;
+  border-right: 1px solid var(--border);
+}
+
+.period-metric:first-child {
+  padding-left: 0;
+}
+
+.period-metric:last-child {
+  border-right: 0;
+}
+
+.period-metric strong {
+  color: var(--foreground);
+  font-size: 18px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+  letter-spacing: -0.035em;
+}
+
+.period-metric span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.period-list {
+  padding-top: 2px;
+}
+
+.period-row {
+  display: flex;
+  width: 100%;
+  min-height: 68px;
+  align-items: center;
+  gap: 4px;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  background: var(--background);
+  color: var(--foreground);
+  transition: background-color 140ms ease;
+}
+
+.period-row:last-child {
+  border-bottom: 0;
+}
+
+.period-row:hover {
+  background: var(--muted-background);
+}
+
+.period-open {
+  display: flex;
+  min-height: 68px;
+  flex: 1;
+  min-width: 0;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 6px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.period-delete {
+  width: 32px;
+  height: 32px;
+  flex: 0 0 auto;
+  margin-right: 6px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--color-slate-400);
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  transition:
+    border-color 140ms ease,
+    background-color 140ms ease,
+    color 140ms ease;
+}
+
+.period-delete:hover,
+.period-delete:focus-visible {
+  border-color: var(--color-red-200);
+  background: var(--color-red-50);
+  color: var(--color-red-700);
+}
+
+.period-delete:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.period-indicator {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+}
+
+.period-indicator--empty,
+.period-indicator--completed {
+  background: var(--color-slate-400);
+}
+
+.period-indicator--upcoming {
+  background: var(--primary);
+}
+
+.period-indicator--active {
+  background: var(--color-amber-500);
+}
+
+.period-copy {
+  display: grid;
+  min-width: 0;
+  flex: 1;
+  gap: 3px;
+}
+
+.period-title {
+  overflow: hidden;
+  font-size: 13px;
+  font-weight: 620;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.period-date {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.period-status {
+  flex: 0 0 auto;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.period-status--empty,
+.period-status--completed {
+  background: var(--color-slate-100);
+  color: var(--color-slate-600);
+}
+
+.period-status--upcoming {
+  background: var(--color-blue-100);
+  color: var(--color-blue-700);
+}
+
+.period-status--active {
+  background: var(--color-amber-100);
+  color: var(--color-amber-700);
+}
+
+.period-arrow {
+  color: var(--color-slate-400);
+  font-size: 16px;
+  transition:
+    color 140ms ease,
+    transform 140ms ease;
+}
+
+.period-row:hover .period-arrow {
+  color: var(--primary);
+  transform: translateX(2px);
+}
+
+@media (max-width: 640px) {
+  .app-topbar,
+  .app-nav,
+  .app-main {
+    width: calc(100% - 32px);
+  }
+
+  .app-topbar {
+    min-height: 58px;
+  }
+
+  .role-control > span {
+    display: none;
+  }
+
+  .app-nav {
+    gap: var(--space-4);
+  }
+
+  .app-main {
+    padding-top: 20px;
+  }
+
+  .period-panel {
+    padding: 16px;
+  }
+
+  .period-summary {
+    gap: 8px;
+  }
+
+  .period-metric {
+    display: grid;
+    gap: 0;
+    padding: 0 8px;
+  }
+
+  .period-metric strong {
+    font-size: 16px;
+  }
+
+  .period-row {
+    align-items: flex-start;
+  }
+
+  .period-status {
+    max-width: 116px;
+    white-space: normal;
+  }
+
+  .period-arrow {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

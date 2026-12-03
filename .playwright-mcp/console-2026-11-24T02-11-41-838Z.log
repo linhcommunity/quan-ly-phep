@@ -1,0 +1,129 @@
+[   36968ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8080/api/kynghi:1
+[   36968ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8080/api/quy-dinh/tham-nien:1
+[   36974ms] TypeError: Failed to fetch
+    at request (http://localhost:5173/src/lib/api.ts:14:20)
+    at Object.getKyNghiList (http://localhost:5173/src/lib/api.ts:39:23)
+    at loadDanhSachDot (http://localhost:5173/src/components/DangKyTrinhKy.svelte:273:50)
+    at http://localhost:5173/src/components/DangKyTrinhKy.svelte:227:47
+    at run$1 (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=d0c1e6a5:35:9)
+    at Array.map (<anonymous>)
+    at http://localhost:5173/node_modules/.vite/deps/index-client-vdY40ClD.js?v=d0c1e6a5:3972:41
+    at untrack (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=d0c1e6a5:5973:10)
+    at $effect (http://localhost:5173/node_modules/.vite/deps/index-client-vdY40ClD.js?v=d0c1e6a5:3972:15)
+    at update_reaction (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=d0c1e6a5:5377:16)
+[   36975ms] TypeError: Failed to fetch
+    at request (http://localhost:5173/src/lib/api.ts:14:20)
+    at Object.getThamNienList (http://localhost:5173/src/lib/api.ts:73:25)
+    at http://localhost:5173/src/App.svelte:191:58
+    at run$1 (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=d0c1e6a5:35:9)
+    at Array.map (<anonymous>)
+    at http://localhost:5173/node_modules/.vite/deps/index-client-vdY40ClD.js?v=d0c1e6a5:3972:41
+    at untrack (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=d0c1e6a5:5973:10)
+    at $effect (http://localhost:5173/node_modules/.vite/deps/index-client-vdY40ClD.js?v=d0c1e6a5:3972:15)
+    at update_reaction (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=d0c1e6a5:5377:16)
+    at update_effect (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=d0c1e6a5:5744:18)
+[   36973ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8080/api/quannhan?don_vi=:1
+[  295104ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8080/api/kynghi:1
+[  295104ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8080/api/quy-dinh/tham-nien:1
+[  295105ms] TypeError: Failed to fetch
+    at request (http://localhost:5173/src/lib/api.ts:14:20)
+    at Object.getKyNghiList (http://localhost:5173/src/lib/api.ts:39:23)
+    at loadDanhSachDot (http://localhost:5173/src/components/DangKyTrinhKy.svelte:273:50)
+    at http://localhost:5173/src/components/DangKyTrinhKy.svelte:227:47
+    at run$1 (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=d0c1e6a5:35:9)
+    at Array.map (<anonymous>)
+    at http://localhost:5173/node_modules/.vite/deps/index-client-vdY40ClD.js?v=d0c1e6a5:3972:41
+    at untrack (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=d0c1e6a5:5973:10)
+    at $effect (http://localhost:5173/node_modules/.vite/deps/index-client-vdY40ClD.js?v=d0c1e6a5:3972:15)
+    at update_reaction (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=d0c1e6a5:5377:16)
+[  295115ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:8080/api/quannhan?don_vi=:1
+[  313261ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:5173/src/app.css?t=1795486615089:1
+[  313261ms] [ERROR] [vite] Failed to reload /src/app.css. This could be due to syntax errors or importing non-existent modules. (see errors above) @ http://localhost:5173/@vite/client:364
+[  342188ms] TypeError: all.filter is not a function
+    at loadDanhSachDot (http://localhost:5173/src/components/DangKyTrinhKy.svelte?t=1795486643918:275:25)
+    at async Promise.all (index 0)
+    at async Module.track_reactivity_loss (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=d0c1e6a5:1344:14)
+    at async http://localhost:5173/src/components/DangKyTrinhKy.svelte?t=1795486643918:227:4
+[  342203ms] TypeError: $.get(...).filter is not a function
+
+	in <unknown>
+	in DangKyTrinhKy.svelte
+	in App.svelte
+	in undefined
+
+    at http://localhost:5173/src/components/DangKyTrinhKy.svelte?t=1795486643918:487:52
+    at untrack (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=d0c1e6a5:5973:10)
+    at http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=d0c1e6a5:4612:4
+    at update_reaction (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=d0c1e6a5:5377:16)
+    at update_effect (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=d0c1e6a5:5744:18)
+    at #traverse (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=d0c1e6a5:2408:32)
+    at #process (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=d0c1e6a5:2290:19)
+    at Batch.flush (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=d0c1e6a5:2560:17)
+    at Array.<anonymous> (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=d0c1e6a5:2683:31)
+    at run_all (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=d0c1e6a5:39:45)
+[  347501ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/bophan:1
+[  347503ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/kynghi:1
+[  347507ms] Error: Lỗi kết nối máy chủ
+    at request (http://localhost:5173/src/lib/api.ts:20:9)
+    at async Module.track_reactivity_loss (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:1344:14)
+    at async loadDanhSachDot (http://localhost:5173/src/components/DangKyTrinhKy.svelte:273:16)
+    at async Promise.all (index 0)
+    at async Module.track_reactivity_loss (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:1344:14)
+    at async http://localhost:5173/src/components/DangKyTrinhKy.svelte:227:4
+[  347522ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/quy-dinh/tham-nien:1
+[  347534ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/quannhan?don_vi=:1
+[  390963ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/bophan:1
+[  390967ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/kynghi:1
+[  390974ms] Error: Lỗi kết nối máy chủ
+    at request (http://localhost:5173/src/lib/api.ts:20:9)
+    at async Module.track_reactivity_loss (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:1344:14)
+    at async loadDanhSachDot (http://localhost:5173/src/components/DangKyTrinhKy.svelte:273:16)
+    at async Promise.all (index 0)
+    at async Module.track_reactivity_loss (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:1344:14)
+    at async http://localhost:5173/src/components/DangKyTrinhKy.svelte:227:4
+[  390976ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/quy-dinh/tham-nien:1
+[  390985ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/quannhan?don_vi=:1
+[  447089ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/gantt?tu_ngay=2026-11-01&den_ngay=2026-11-30&don_vi=:1
+[  447090ms] Error: Lỗi kết nối máy chủ
+    at request (http://localhost:5173/src/lib/api.ts:20:9)
+    at async Module.track_reactivity_loss (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:1344:14)
+    at async loadGantt (http://localhost:5173/src/components/GanttDashboard.svelte:90:18)
+[  450486ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/gantt?tu_ngay=2026-01-01&den_ngay=2026-12-31&don_vi=:1
+[  450494ms] Error: Lỗi kết nối máy chủ
+    at request (http://localhost:5173/src/lib/api.ts:20:9)
+    at async Module.track_reactivity_loss (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:1344:14)
+    at async loadGantt (http://localhost:5173/src/components/GanttDashboard.svelte:90:18)
+[  452534ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/gantt?tu_ngay=2026-11-01&den_ngay=2026-11-30&don_vi=:1
+[  452537ms] Error: Lỗi kết nối máy chủ
+    at request (http://localhost:5173/src/lib/api.ts:20:9)
+    at async Module.track_reactivity_loss (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:1344:14)
+    at async loadGantt (http://localhost:5173/src/components/GanttDashboard.svelte:90:18)
+[  453940ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/quannhan?don_vi=:1
+[  453941ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/bophan:1
+[  453970ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/tinh:1
+[  489391ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/bophan:1
+[  489403ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/quannhan?don_vi=:1
+[  489404ms] Error: Lỗi kết nối máy chủ
+    at request (http://localhost:5173/src/lib/api.ts:20:9)
+    at async Module.track_reactivity_loss (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:1344:14)
+    at async loadAll (http://localhost:5173/src/components/BoPhanManager.svelte:96:24)
+[  494098ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/kynghi:1
+[  494105ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/bophan:1
+[  494106ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/quy-dinh/tham-nien:1
+[  496744ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/quannhan?don_vi=:1
+[  496750ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/gantt?tu_ngay=2026-11-01&den_ngay=2026-11-30&don_vi=:1
+[  496759ms] Error: Lỗi kết nối máy chủ
+    at request (http://localhost:5173/src/lib/api.ts:20:9)
+    at async Module.track_reactivity_loss (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:1344:14)
+    at async loadGantt (http://localhost:5173/src/components/GanttDashboard.svelte:90:18)
+[  496791ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/tinh:1
+[  496792ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/bophan:1
+[  497247ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/bophan:1
+[  497278ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/quannhan?don_vi=:1
+[  497281ms] Error: Lỗi kết nối máy chủ
+    at request (http://localhost:5173/src/lib/api.ts:20:9)
+    at async Module.track_reactivity_loss (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:1344:14)
+    at async loadAll (http://localhost:5173/src/components/BoPhanManager.svelte:96:24)
+[  540252ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/bophan:1
+[  540252ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/kynghi:1
+[  540257ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/quy-dinh/tham-nien:1

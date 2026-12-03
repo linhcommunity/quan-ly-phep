@@ -1,0 +1,88 @@
+- generic [ref=f7e3]:
+  - banner [ref=f7e4]:
+    - generic [ref=f7e5]:
+      - link "Quản lý phép - Trang chủ" [ref=f7e6] [cursor=pointer]:
+        - /url: /
+        - generic [aria-hidden] [ref=f7e7]: HĐ
+        - generic [ref=f7e8]:
+          - generic [ref=f7e9]: HĐ102
+          - generic [ref=f7e10]: Quản lý phép
+      - generic [ref=f7e11]:
+        - generic [ref=f7e12]: Vai trò
+        - combobox "Vai trò" [ref=f7e13]:
+          - option "Quản trị" [selected]
+          - option "Cán bộ tổng hợp"
+          - option "Thủ trưởng · Chỉ xem"
+    - navigation "Điều hướng chính" [ref=f7e14]:
+      - button "Đợt nghỉ" [ref=f7e15] [cursor=pointer]
+      - button "Lịch quân số" [active] [ref=f7e16] [cursor=pointer]
+      - button "Quân nhân" [ref=f7e17] [cursor=pointer]
+      - button "Đơn vị" [ref=f7e18] [cursor=pointer]
+      - button "Cấu hình" [ref=f7e19] [cursor=pointer]
+  - main [ref=f7e20]:
+    - generic [ref=f7e42]:
+      - generic [ref=f7e43]:
+        - generic [ref=f7e44]:
+          - generic [ref=f7e45]:
+            - paragraph [ref=f7e46]: LỊCH NGHỈ
+            - heading "Quân số theo thời gian" [level=2] [ref=f7e47]
+          - generic "Chế độ xem" [ref=f7e48]:
+            - button "Tháng" [ref=f7e49] [cursor=pointer]
+            - button "Năm" [ref=f7e50] [cursor=pointer]
+        - generic [ref=f7e51]:
+          - generic [ref=f7e52]: Chọn tháng
+          - textbox "Chọn tháng" [ref=f7e53]: 2026-11
+          - generic [ref=f7e54]: Lọc đơn vị
+          - searchbox "Lọc đơn vị" [ref=f7e55]
+          - status
+      - generic "Chú giải" [ref=f7e56]:
+        - generic [ref=f7e57]: Nghỉ phép
+        - generic [ref=f7e59]: Tranh thủ
+        - generic [ref=f7e61]: Giữ và kéo trên trục ngày để co giãn thang thời gian
+      - alert [ref=f7e62]: Lỗi kết nối máy chủ
+      - region "Biểu đồ lịch nghỉ quân nhân" [ref=f7e63]:
+        - generic [ref=f7e69]:
+          - grid [ref=f7e73]:
+            - rowgroup [ref=f7e76]:
+              - row [ref=f7e77]:
+                - columnheader "Quân nhân" [ref=f7e78]
+                - columnheader "Đơn vị" [ref=f7e81]
+          - generic [ref=f7e86]:
+            - generic [ref=f7e87]: November 2026
+            - generic [ref=f7e90]:
+              - generic [ref=f7e91]: "1"
+              - generic [ref=f7e93]: "2"
+              - generic [ref=f7e95]: "3"
+              - generic [ref=f7e97]: "4"
+              - generic [ref=f7e99]: "5"
+              - generic [ref=f7e101]: "6"
+              - generic [ref=f7e103]: "7"
+              - generic [ref=f7e105]: "8"
+              - generic [ref=f7e107]: "9"
+              - generic [ref=f7e109]: "10"
+              - generic [ref=f7e111]: "11"
+              - generic [ref=f7e113]: "12"
+              - generic [ref=f7e115]: "13"
+              - generic [ref=f7e117]: "14"
+              - generic [ref=f7e119]: "15"
+              - generic [ref=f7e121]: "16"
+              - generic [ref=f7e123]: "17"
+              - generic [ref=f7e125]: "18"
+              - generic [ref=f7e127]: "19"
+              - generic [ref=f7e129]: "20"
+              - generic [ref=f7e131]: "21"
+              - generic [ref=f7e133]: "22"
+              - generic [ref=f7e135]: "23"
+              - generic [ref=f7e137]: "24"
+              - generic [ref=f7e139]: "25"
+              - generic [ref=f7e141]: "26"
+              - generic [ref=f7e143]: "27"
+              - generic [ref=f7e145]: "28"
+              - generic [ref=f7e147]: "29"
+              - generic [ref=f7e149]: "30"
+      - generic [ref=f7e155]:
+        - generic [ref=f7e156]: Tổng quan
+        - button "Cuộn biểu đồ sang trái" [ref=f7e157] [cursor=pointer]: ‹
+        - slider "Điều hướng thời gian" [ref=f7e158]
+        - button "Cuộn biểu đồ sang phải" [ref=f7e161] [cursor=pointer]: ›
+        - generic [ref=f7e162]: 2026-11-01 – 2026-11-30

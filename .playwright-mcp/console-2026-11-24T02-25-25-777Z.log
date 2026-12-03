@@ -1,0 +1,26 @@
+[   31779ms] TypeError: Cannot read properties of null (reading 'map')
+
+	in <unknown>
+	in App.svelte
+	in undefined
+
+    at http://localhost:5173/src/components/QuanNhanManager.svelte?t=1795486985790:310:25
+    at update_reaction (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:5377:16)
+    at execute_derived (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:1842:10)
+    at update_derived (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:1865:9)
+    at is_dirty (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:5216:4)
+    at update_derived (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:1859:7)
+    at is_dirty (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:5216:4)
+    at #traverse (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:2408:14)
+    at #process (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:2290:19)
+    at Batch.flush (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:2560:17)
+[  128373ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/xa?ma_tinh=C%E1%BA%A5p:1
+[  128377ms] Error: Lỗi kết nối máy chủ
+    at request (http://localhost:5173/src/lib/api.ts?t=1795486985790:20:9)
+    at async Module.track_reactivity_loss (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:1344:14)
+    at async onChangeTinh (http://localhost:5173/src/components/QuanNhanManager.svelte?t=1795487182890:303:18)
+[  134934ms] [ERROR] Failed to load resource: the server responded with a status of 502 (Bad Gateway) @ http://localhost:5173/api/xa?ma_tinh=40:1
+[  134937ms] Error: Lỗi kết nối máy chủ
+    at request (http://localhost:5173/src/lib/api.ts?t=1795486985790:20:9)
+    at async Module.track_reactivity_loss (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:1344:14)
+    at async onChangeTinh (http://localhost:5173/src/components/QuanNhanManager.svelte?t=1795487182890:303:18)

@@ -1,0 +1,25 @@
+{
+	"mcpServers": {
+		"gopls": {
+			"type": "stdio",
+			"command": "/home/kendy/go/bin/gopls",
+			"args": [
+				"mcp"
+			],
+			"tools": [
+				"*"
+			]
+		},
+		"playwright": {
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"-y",
+				"@playwright/mcp@latest"
+			],
+			"tools": [
+				"*"
+			]
+		}
+	}
+}

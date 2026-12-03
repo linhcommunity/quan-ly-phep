@@ -1,0 +1,21 @@
+[   25702ms] [LOG] [vite] server connection lost. Polling for restart... @ http://localhost:5173/@vite/client:1078
+[   69770ms] TypeError: Cannot read properties of null (reading 'map')
+    at moChiTietDot (http://localhost:5173/src/components/DangKyTrinhKy.svelte:311:25)
+[   72888ms] TypeError: Cannot read properties of null (reading 'map')
+    at moChiTietDot (http://localhost:5173/src/components/DangKyTrinhKy.svelte:311:25)
+[   74838ms] TypeError: Cannot read properties of null (reading 'map')
+
+	in <unknown>
+	in App.svelte
+	in undefined
+
+    at http://localhost:5173/src/components/QuanNhanManager.svelte:310:25
+    at update_reaction (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:5377:16)
+    at execute_derived (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:1842:10)
+    at update_derived (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:1865:9)
+    at is_dirty (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:5216:4)
+    at update_derived (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:1859:7)
+    at is_dirty (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:5216:4)
+    at #traverse (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:2408:14)
+    at #process (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:2290:19)
+    at Batch.flush (http://localhost:5173/node_modules/.vite/deps/runtime-BDO_D54H.js?v=1363c2dc:2560:17)

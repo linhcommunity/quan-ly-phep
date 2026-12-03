@@ -1,0 +1,151 @@
+- generic [ref=f3e3]:
+  - banner [ref=f3e4]:
+    - generic [ref=f3e5]:
+      - link "Quản lý phép - Trang chủ" [ref=f3e6] [cursor=pointer]:
+        - /url: /
+        - generic [aria-hidden] [ref=f3e7]: HĐ
+        - generic [ref=f3e8]:
+          - generic [ref=f3e9]: HĐ102
+          - generic [ref=f3e10]: Quản lý phép
+      - generic [ref=f3e11]:
+        - generic [ref=f3e12]: Vai trò
+        - combobox "Vai trò" [ref=f3e13]:
+          - option "Quản trị" [selected]
+          - option "Cán bộ tổng hợp"
+          - option "Thủ trưởng · Chỉ xem"
+    - navigation "Điều hướng chính" [ref=f3e14]:
+      - button "Đợt nghỉ" [ref=f3e15] [cursor=pointer]
+      - button "Lịch quân số" [active] [ref=f3e16] [cursor=pointer]
+      - button "Quân nhân" [ref=f3e17] [cursor=pointer]
+      - button "Đơn vị" [ref=f3e18] [cursor=pointer]
+      - button "Cấu hình" [ref=f3e19] [cursor=pointer]
+  - main [ref=f3e20]:
+    - generic [ref=f3e842]:
+      - generic [ref=f3e843]:
+        - generic [ref=f3e844]:
+          - generic [ref=f3e845]:
+            - paragraph [ref=f3e846]: LỊCH NGHỈ
+            - heading "Quân số theo thời gian" [level=2] [ref=f3e847]
+          - generic "Chế độ xem" [ref=f3e848]:
+            - button "Tháng" [ref=f3e849] [cursor=pointer]
+            - button "Năm" [ref=f3e850] [cursor=pointer]
+        - generic [ref=f3e851]:
+          - generic [ref=f3e852]: Chọn tháng
+          - textbox "Chọn tháng" [ref=f3e853]: 2026-11
+          - generic [ref=f3e854]: Lọc đơn vị
+          - searchbox "Lọc đơn vị" [ref=f3e855]
+          - status
+      - generic "Chú giải" [ref=f3e856]:
+        - generic [ref=f3e857]: Nghỉ phép
+        - generic [ref=f3e859]: Tranh thủ
+        - generic [ref=f3e861]: Giữ và kéo trên trục ngày để co giãn thang thời gian
+      - region "Biểu đồ lịch nghỉ quân nhân" [ref=f3e862]:
+        - generic [ref=f3e868]:
+          - grid [ref=f3e872]:
+            - generic [ref=f3e873]:
+              - rowgroup [ref=f3e875]:
+                - row [ref=f3e876]:
+                  - columnheader "Quân nhân / nội dung" [ref=f3e877]
+                  - columnheader "Đơn vị" [ref=f3e880]
+              - generic [ref=f3e883]:
+                - row [expanded] [ref=f3e884]:
+                  - gridcell "4/ Nguyễn Trọng Biên" [ref=f3e885]:
+                    - generic [ref=f3e886]:
+                      - generic [ref=f3e887] [cursor=pointer]
+                      - generic [ref=f3e888]: 4/ Nguyễn Trọng Biên
+                  - gridcell "1011" [ref=f3e889]
+                - row [ref=f3e890]:
+                  - gridcell "Tranh thủ" [ref=f3e891]
+                  - gridcell "1011" [ref=f3e895]
+                - row [expanded] [ref=f3e896]:
+                  - gridcell "4/ Trần Quỳnh Anh" [ref=f3e897]:
+                    - generic [ref=f3e898]:
+                      - generic [ref=f3e899] [cursor=pointer]
+                      - generic [ref=f3e900]: 4/ Trần Quỳnh Anh
+                  - gridcell "1011" [ref=f3e901]
+                - row [ref=f3e902]:
+                  - gridcell "Tranh thủ" [ref=f3e903]
+                  - gridcell "1011" [ref=f3e907]
+                - row [expanded] [ref=f3e908]:
+                  - gridcell "4/ Nguyễn Tiến Đạt" [ref=f3e909]:
+                    - generic [ref=f3e910]:
+                      - generic [ref=f3e911] [cursor=pointer]
+                      - generic [ref=f3e912]: 4/ Nguyễn Tiến Đạt
+                  - gridcell "1011" [ref=f3e913]
+                - row [ref=f3e914]:
+                  - gridcell "Tranh thủ" [ref=f3e915]
+                  - gridcell "1011" [ref=f3e919]
+                - row [expanded] [ref=f3e920]:
+                  - gridcell "4/ Nguyễn Bảo Quốc" [ref=f3e921]:
+                    - generic [ref=f3e922]:
+                      - generic [ref=f3e923] [cursor=pointer]
+                      - generic [ref=f3e924]: 4/ Nguyễn Bảo Quốc
+                  - gridcell "1011" [ref=f3e925]
+                - row [ref=f3e926]:
+                  - gridcell "Tranh thủ" [ref=f3e927]
+                  - gridcell "1011" [ref=f3e931]
+                - row [expanded] [ref=f3e932]:
+                  - gridcell "3/CN Vũ Khắc Trung" [ref=f3e933]:
+                    - generic [ref=f3e934]:
+                      - generic [ref=f3e935] [cursor=pointer]
+                      - generic [ref=f3e936]: 3/CN Vũ Khắc Trung
+                  - gridcell "1011" [ref=f3e937]
+                - row [ref=f3e938]:
+                  - gridcell "Nghỉ phép" [ref=f3e939]
+                  - gridcell "1011" [ref=f3e943]
+                - row [expanded] [ref=f3e944]:
+                  - gridcell "2//CN Đào Văn Chương" [ref=f3e945]:
+                    - generic [ref=f3e946]:
+                      - generic [ref=f3e947] [cursor=pointer]
+                      - generic [ref=f3e948]: 2//CN Đào Văn Chương
+                  - gridcell "1011" [ref=f3e949]
+                - row [ref=f3e950]:
+                  - gridcell "Nghỉ phép" [ref=f3e951]
+                  - gridcell "1011" [ref=f3e955]
+          - generic [ref=f3e958]:
+            - generic [ref=f3e959]:
+              - generic [ref=f3e960]: November 2026
+              - generic [ref=f3e963]:
+                - generic [ref=f3e964]: "1"
+                - generic [ref=f3e966]: "2"
+                - generic [ref=f3e968]: "3"
+                - generic [ref=f3e970]: "4"
+                - generic [ref=f3e972]: "5"
+                - generic [ref=f3e974]: "6"
+                - generic [ref=f3e976]: "7"
+                - generic [ref=f3e978]: "8"
+                - generic [ref=f3e980]: "9"
+                - generic [ref=f3e982]: "10"
+                - generic [ref=f3e984]: "11"
+                - generic [ref=f3e986]: "12"
+                - generic [ref=f3e988]: "13"
+                - generic [ref=f3e990]: "14"
+                - generic [ref=f3e992]: "15"
+                - generic [ref=f3e994]: "16"
+                - generic [ref=f3e996]: "17"
+                - generic [ref=f3e998]: "18"
+                - generic [ref=f3e1000]: "19"
+                - generic [ref=f3e1002]: "20"
+                - generic [ref=f3e1004]: "21"
+                - generic [ref=f3e1006]: "22"
+                - generic [ref=f3e1008]: "23"
+                - generic [ref=f3e1010]: "24"
+                - generic [ref=f3e1012]: "25"
+                - generic [ref=f3e1014]: "26"
+                - generic [ref=f3e1016]: "27"
+                - generic [ref=f3e1018]: "28"
+                - generic [ref=f3e1020]: "29"
+                - generic [ref=f3e1022]: "30"
+            - generic [ref=f3e1026]:
+              - generic [ref=f3e1028] [cursor=pointer]: Tranh thủ
+              - generic [ref=f3e1030] [cursor=pointer]: Tranh thủ
+              - generic [ref=f3e1032] [cursor=pointer]: Tranh thủ
+              - generic [ref=f3e1034] [cursor=pointer]: Tranh thủ
+              - generic [ref=f3e1036] [cursor=pointer]: Nghỉ phép
+              - generic [ref=f3e1038] [cursor=pointer]: Nghỉ phép
+      - generic [ref=f3e1040]:
+        - generic [ref=f3e1041]: Tổng quan
+        - button "Cuộn biểu đồ sang trái" [ref=f3e1042] [cursor=pointer]: ‹
+        - slider "Điều hướng thời gian" [ref=f3e1043]
+        - button "Cuộn biểu đồ sang phải" [ref=f3e1052] [cursor=pointer]: ›
+        - generic [ref=f3e1053]: 2026-11-01 – 2026-11-30

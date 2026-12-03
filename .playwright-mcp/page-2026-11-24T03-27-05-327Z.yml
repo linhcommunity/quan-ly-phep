@@ -1,0 +1,96 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - link "Quản lý phép - Trang chủ" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - generic [aria-hidden] [ref=e7]: Q
+        - generic [ref=e8]:
+          - generic [ref=e9]: QUÂN LỰC
+          - generic [ref=e10]: Quản lý phép
+      - generic [ref=e11]:
+        - generic [ref=e12]: Vai trò hiện tại
+        - combobox "Vai trò hiện tại" [ref=e13]:
+          - option "Quản trị" [selected]
+          - option "Cán bộ tổng hợp"
+          - option "Thủ trưởng · Chỉ xem"
+    - navigation "Điều hướng chính" [ref=e14]:
+      - button "Đợt nghỉ" [ref=e15] [cursor=pointer]
+      - button "Lịch quân số" [ref=e16] [cursor=pointer]
+      - button "Quân nhân" [active] [ref=e17] [cursor=pointer]
+      - button "Đơn vị" [ref=e18] [cursor=pointer]
+      - button "Cấu hình" [ref=e19] [cursor=pointer]
+  - main [ref=e20]:
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - generic [ref=e44]:
+          - generic [ref=e45]:
+            - heading "Thêm Quân nhân mới" [level=3] [ref=e46]
+            - generic [ref=e47]:
+              - button "⬆ Nhập từ Excel / CSV" [ref=e48]
+              - 'generic "Định dạng 10 cột: TT | Họ và tên | nhập ngũ | C.bậc | Chức vụ | Gốc | Hiện tại | Loại | Xã | Tỉnh" [ref=e49] [cursor=pointer]': ⬆ Nhập từ Excel / CSV
+          - generic [ref=e50]: ⚠️ Lỗi kết nối máy chủ
+          - generic [ref=e51]:
+            - generic [ref=e52]:
+              - generic [ref=e53]: Họ và tên *
+              - textbox "Họ và tên *" [ref=e54]:
+                - /placeholder: Nguyễn Doãn Hoàn
+            - generic [ref=e55]:
+              - generic [ref=e56]: Cấp bậc *
+              - textbox "Cấp bậc *" [ref=e57]:
+                - /placeholder: 2// hoặc 1//CN
+            - generic [ref=e58]:
+              - generic [ref=e59]: Chức vụ
+              - textbox "Chức vụ" [ref=e60]:
+                - /placeholder: HĐT, TLHC...
+            - generic [ref=e61]:
+              - generic [ref=e62]: Nhập ngũ (MM/YYYY) *
+              - textbox "Nhập ngũ (MM/YYYY) *" [ref=e63]:
+                - /placeholder: 09/2002
+            - generic [ref=e64]:
+              - generic [ref=e65]: Bộ phận Gốc *
+              - combobox "Bộ phận Gốc *" [ref=e66]
+            - generic [ref=e67]:
+              - generic [ref=e68]: Bộ phận Hiện tại
+              - combobox "Bộ phận Hiện tại" [ref=e69]
+            - generic [ref=e70]:
+              - generic [ref=e71]: Số điện thoại
+              - textbox "Số điện thoại" [ref=e72]:
+                - /placeholder: 098...
+            - generic [ref=e73]:
+              - generic [ref=e74]: Loại quản lý
+              - combobox "Loại quản lý" [ref=e75]:
+                - option "Cán bộ"
+                - option "Quân lực" [selected]
+            - generic [ref=e76]:
+              - generic [ref=e77]: Quê quán — Tỉnh / Thành phố
+              - combobox "Quê quán — Tỉnh / Thành phố" [ref=e78]:
+                - option "-- Chọn Tỉnh / Thành phố --" [selected]
+            - generic [ref=e79]:
+              - generic [ref=e80]: Quê quán — Phường / Xã
+              - combobox "Quê quán — Phường / Xã" [disabled] [ref=e81]:
+                - option "-- Chọn Phường / Xã --" [selected]
+          - button "+ Lưu quân nhân" [ref=e83] [cursor=pointer]
+        - generic [ref=e84]:
+          - generic [ref=e85]:
+            - heading "Danh sách Quân số (0/0)" [level=3] [ref=e86]
+            - generic [ref=e87]:
+              - combobox [ref=e88]:
+                - option "-- Tất cả đơn vị / bộ phận --" [selected]
+              - combobox [ref=e89]:
+                - option "Tất cả trạng thái" [selected]
+                - option "Đang công tác tại ĐV"
+                - option "Đã khóa (Công tác / Chuyển ĐV)"
+              - textbox "Tìm tên, cấp bậc, chức vụ..." [ref=e90]
+          - table [ref=e92]:
+            - rowgroup [ref=e93]:
+              - row [ref=e94]:
+                - columnheader "Họ và tên" [ref=e95]
+                - columnheader "C.bậc / Chức vụ" [ref=e96]
+                - columnheader "Gốc / Hiện tại" [ref=e97]
+                - columnheader "Nhập ngũ" [ref=e98]
+                - columnheader "Loại" [ref=e99]
+                - columnheader "Thao tác" [ref=e100]
+            - rowgroup [ref=e101]:
+              - row [ref=e102]:
+                - cell "Không tìm thấy quân nhân phù hợp" [ref=e103]
+      - generic [ref=e104]: Bấm vào tên một quân nhân ở bảng bên trái để xem chi tiết quỹ phép & ngày tranh thủ hành chính.

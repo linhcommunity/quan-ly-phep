@@ -1,0 +1,46 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - link "Quản lý phép - Trang chủ" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - generic [aria-hidden] [ref=e7]: Q
+        - generic [ref=e8]:
+          - generic [ref=e9]: QUÂN LỰC
+          - generic [ref=e10]: Quản lý phép
+      - generic [ref=e11]:
+        - generic [ref=e12]: Vai trò hiện tại
+        - combobox "Vai trò hiện tại" [ref=e13]:
+          - option "Quản trị" [selected]
+          - option "Cán bộ tổng hợp"
+          - option "Thủ trưởng · Chỉ xem"
+    - navigation "Điều hướng chính" [ref=e14]:
+      - button "Đợt nghỉ" [ref=e15] [cursor=pointer]
+      - button "Lịch quân số" [ref=e16] [cursor=pointer]
+      - button "Quân nhân" [ref=e17] [cursor=pointer]
+      - button "Đơn vị" [ref=e18] [cursor=pointer]
+      - button "Cấu hình" [ref=e19] [cursor=pointer]
+  - main [ref=e20]:
+    - generic [ref=e21]:
+      - generic [ref=e22]:
+        - generic [ref=e23]:
+          - paragraph [ref=e24]: Quản lý nghỉ phép
+          - generic [ref=e25]:
+            - heading "Đợt nghỉ & trình ký" [level=2] [ref=e26]
+            - combobox [ref=e27]:
+              - option "Năm 2025"
+              - option "Năm 2026" [selected]
+              - option "Năm 2027"
+        - button "+ Tạo đợt nghỉ" [ref=e28] [cursor=pointer]
+      - generic "Tổng quan các đợt nghỉ" [ref=e29]:
+        - generic [ref=e30]:
+          - strong [ref=e31]: "0"
+          - generic [ref=e32]: Đợt trong năm
+        - generic [ref=e33]:
+          - strong [ref=e34]: "0"
+          - generic [ref=e35]: Lượt đăng ký
+        - generic [ref=e36]:
+          - strong [ref=e37]: "0"
+          - generic [ref=e38]: Sắp diễn ra
+      - alert [ref=e39]:
+        - generic [ref=e40]: Lỗi kết nối máy chủ
+        - button "Thử lại" [ref=e41] [cursor=pointer]

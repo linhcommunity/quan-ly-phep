@@ -1,0 +1,128 @@
+- generic [ref=f8e3]:
+  - banner [ref=f8e4]:
+    - generic [ref=f8e5]:
+      - link "Quản lý phép - Trang chủ" [ref=f8e6] [cursor=pointer]:
+        - /url: /
+        - generic [aria-hidden] [ref=f8e7]: Q
+        - generic [ref=f8e8]:
+          - generic [ref=f8e9]: QUÂN LỰC
+          - generic [ref=f8e10]: Quản lý phép
+      - generic [ref=f8e11]:
+        - generic [ref=f8e12]: Vai trò hiện tại
+        - combobox "Vai trò hiện tại" [ref=f8e13]:
+          - option "Quản trị" [selected]
+          - option "Cán bộ tổng hợp"
+          - option "Thủ trưởng · Chỉ xem"
+    - navigation "Điều hướng chính" [ref=f8e14]:
+      - button "Đợt nghỉ" [ref=f8e15] [cursor=pointer]
+      - button "Lịch quân số" [ref=f8e16] [cursor=pointer]
+      - button "Quân nhân" [active] [ref=f8e17] [cursor=pointer]
+      - button "Đơn vị" [ref=f8e18] [cursor=pointer]
+      - button "Cấu hình" [ref=f8e19] [cursor=pointer]
+  - main [ref=f8e20]:
+    - generic [ref=f8e61]:
+      - generic [ref=f8e62]:
+        - generic [ref=f8e63]:
+          - generic [ref=f8e64]:
+            - heading "Thêm Quân nhân mới" [level=3] [ref=f8e65]
+            - button "⬆ Nhập từ Excel / CSV" [ref=f8e67] [cursor=pointer]
+          - generic [ref=f8e68]:
+            - generic [ref=f8e69]:
+              - generic [ref=f8e70]: Họ và tên *
+              - textbox "Họ và tên *" [ref=f8e71]:
+                - /placeholder: Nguyễn Doãn Hoàn
+            - generic [ref=f8e72]:
+              - generic [ref=f8e73]: Cấp bậc *
+              - textbox "Cấp bậc *" [ref=f8e74]:
+                - /placeholder: 2// hoặc 1//CN
+            - generic [ref=f8e75]:
+              - generic [ref=f8e76]: Chức vụ
+              - textbox "Chức vụ" [ref=f8e77]:
+                - /placeholder: HĐT, TLHC...
+            - generic [ref=f8e78]:
+              - generic [ref=f8e79]: Nhập ngũ (MM/YYYY) *
+              - textbox "Nhập ngũ (MM/YYYY) *" [ref=f8e80]:
+                - /placeholder: 09/2002
+            - generic [ref=f8e81]:
+              - generic [ref=f8e82]: Bộ phận Gốc *
+              - combobox "Bộ phận Gốc *" [ref=f8e83]
+            - generic [ref=f8e84]:
+              - generic [ref=f8e85]: Bộ phận Hiện tại
+              - combobox "Bộ phận Hiện tại" [ref=f8e86]
+            - generic [ref=f8e87]:
+              - generic [ref=f8e88]: Số điện thoại
+              - textbox "Số điện thoại" [ref=f8e89]:
+                - /placeholder: 098...
+            - generic [ref=f8e90]:
+              - generic [ref=f8e91]: Loại quản lý
+              - combobox "Loại quản lý" [ref=f8e92]:
+                - option "Cán bộ"
+                - option "Quân lực" [selected]
+            - generic [ref=f8e93]:
+              - generic [ref=f8e94]: Quê quán — Tỉnh / Thành phố
+              - combobox "Quê quán — Tỉnh / Thành phố" [ref=f8e95]:
+                - option "-- Chọn Tỉnh / Thành phố --" [selected]
+                - option "Thành phố Hà Nội (01)"
+                - option "Tỉnh Cao Bằng (04)"
+                - option "Tỉnh Tuyên Quang (08)"
+                - option "Tỉnh Điện Biên (11)"
+                - option "Tỉnh Lai Châu (12)"
+                - option "Tỉnh Sơn La (14)"
+                - option "Tỉnh Lào Cai (15)"
+                - option "Tỉnh Thái Nguyên (19)"
+                - option "Tỉnh Lạng Sơn (20)"
+                - option "Thành phố Quảng Ninh (22)"
+                - option "Thành phố Bắc Ninh (24)"
+                - option "Tỉnh Phú Thọ (25)"
+                - option "Thành phố Hải Phòng (31)"
+                - option "Tỉnh Hưng Yên (33)"
+                - option "Tỉnh Ninh Bình (37)"
+                - option "Tỉnh Thanh Hóa (38)"
+                - option "Tỉnh Nghệ An (40)"
+                - option "Tỉnh Hà Tĩnh (42)"
+                - option "Tỉnh Quảng Trị (44)"
+                - option "Thành phố Huế (46)"
+                - option "Thành phố Đà Nẵng (48)"
+                - option "Tỉnh Quảng Ngãi (51)"
+                - option "Tỉnh Gia Lai (52)"
+                - option "Tỉnh Khánh Hòa (56)"
+                - option "Tỉnh Đắk Lắk (66)"
+                - option "Tỉnh Lâm Đồng (68)"
+                - option "Thành phố Đồng Nai (75)"
+                - option "Thành phố Hồ Chí Minh (79)"
+                - option "Tỉnh Tây Ninh (80)"
+                - option "Tỉnh Đồng Tháp (82)"
+                - option "Tỉnh Vĩnh Long (86)"
+                - option "Tỉnh An Giang (91)"
+                - option "Thành phố Cần Thơ (92)"
+                - option "Tỉnh Cà Mau (96)"
+                - option "Mã TP (Cấp)"
+            - generic [ref=f8e96]:
+              - generic [ref=f8e97]: Quê quán — Phường / Xã
+              - combobox "Quê quán — Phường / Xã" [disabled] [ref=f8e98]:
+                - option "-- Chọn Phường / Xã --" [selected]
+          - button "+ Lưu quân nhân" [ref=f8e100] [cursor=pointer]
+        - generic [ref=f8e101]:
+          - generic [ref=f8e102]:
+            - heading "Danh sách Quân số (0/0)" [level=3] [ref=f8e103]
+            - generic [ref=f8e104]:
+              - combobox [ref=f8e105]:
+                - option "-- Tất cả đơn vị / bộ phận --" [selected]
+              - combobox [ref=f8e106]:
+                - option "Tất cả trạng thái" [selected]
+                - option "Đang công tác tại ĐV"
+                - option "Đã khóa (Công tác / Chuyển ĐV)"
+              - textbox "Tìm tên, cấp bậc, chức vụ..." [ref=f8e107]
+          - table [ref=f8e109]:
+            - rowgroup [ref=f8e110]:
+              - row [ref=f8e111]:
+                - columnheader "Họ và tên" [ref=f8e112]
+                - columnheader "C.bậc / Chức vụ" [ref=f8e113]
+                - columnheader "Gốc / Hiện tại" [ref=f8e114]
+                - columnheader "Nhập ngũ" [ref=f8e115]
+                - columnheader "Loại" [ref=f8e116]
+                - columnheader "Thao tác" [ref=f8e117]
+            - rowgroup [ref=f8e118]:
+              - row [ref=f8e119]:
+                - cell "Không tìm thấy quân nhân phù hợp" [ref=f8e120]
+      - generic [ref=f8e121]: Bấm vào tên một quân nhân ở bảng bên trái để xem chi tiết quỹ phép & ngày tranh thủ hành chính.

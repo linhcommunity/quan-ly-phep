@@ -1,0 +1,16 @@
+
+Trigger 1: Thiết lập hệ thống thẩm mỹ gốc (Chạy đầu tiên cho toàn dự án)
+"Hãy dùng better-design MCP lấy bộ design token theo phong cách [Linear / Vercel / Stripe / Apple] (chọn 1 phong cách bạn thích). Cập nhật bảng màu, font chữ và khoảng cách này vào file CSS chính trong frontend/, loại bỏ hoàn toàn các màu sắc mặc định rời rạc. Sau đó dùng playwright chụp ảnh trang chủ hiện tại để kiểm tra."
+
+Trigger 2: Xây dựng tính năng Full-stack mới (Đọc Go -> Vẽ Svelte)
+
+"Hãy dùng gopls đọc các struct và API handler liên quan đến [tên tính năng, ví dụ: quản lý người dùng / đơn hàng] ở backend Go. Dựa trên dữ liệu trả về của API đó, hãy dùng shadcn-svelte và svelte MCP (nhớ chạy svelte-autofixer) để dựng trang giao diện hoàn chỉnh trong frontend/ theo đúng design token đã chốt. Yêu cầu mật độ thông tin gọn gàng, phân cấp thị giác rõ ràng như phần mềm SaaS chuyên nghiệp, sau đó dùng playwright mở trình duyệt kiểm tra lại hiển thị."
+
+Trigger 3: "Tẩy mùi AI" và nâng cấp một trang giao diện có sẵn
+
+"Hãy dùng playwright mở trang [đường dẫn trang, ví dụ: /dashboard] đang chạy để chụp ảnh và đánh giá các điểm trông còn thô hoặc giống 'AI tự viết' (ví dụ: thừa khoảng trống, card lồng nhau, thiếu trạng thái hover/loading). Sau đó đối chiếu với quy tắc của better-design và component của shadcn-svelte để thiết kế lại trang này cho sắc sảo, tinh tế hơn."
+
+Trigger 4: Đồng bộ khi sửa API ở Backend Go
+
+"Tôi vừa sửa trường dữ liệu trong struct [TênStruct] ở Go. Hãy dùng gopls kiểm tra toàn bộ các nơi bị ảnh hưởng ở backend, sau đó tự động cập nhật lại kiểu dữ liệu TypeScript và các component hiển thị tương ứng bên frontend/ thông qua svelte MCP."
+không 

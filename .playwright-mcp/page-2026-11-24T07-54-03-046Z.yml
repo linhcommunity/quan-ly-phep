@@ -1,0 +1,60 @@
+- generic [ref=f1e3]:
+  - banner [ref=f1e4]:
+    - generic [ref=f1e5]:
+      - link "Quản lý phép - Trang chủ" [ref=f1e6] [cursor=pointer]:
+        - /url: /
+        - generic [aria-hidden] [ref=f1e7]: HĐ
+        - generic [ref=f1e8]:
+          - generic [ref=f1e9]: HĐ102
+          - generic [ref=f1e10]: Quản lý phép
+      - generic [ref=f1e11]:
+        - generic [ref=f1e12]: Vai trò
+        - combobox "Vai trò" [ref=f1e13]:
+          - option "Quản trị" [selected]
+          - option "Cán bộ tổng hợp"
+          - option "Thủ trưởng · Chỉ xem"
+    - navigation "Điều hướng chính" [ref=f1e14]:
+      - button "Đợt nghỉ" [ref=f1e15] [cursor=pointer]
+      - button "Lịch quân số" [ref=f1e16] [cursor=pointer]
+      - button "Quân nhân" [ref=f1e17] [cursor=pointer]
+      - button "Đơn vị" [ref=f1e18] [cursor=pointer]
+      - button "Cấu hình" [ref=f1e19] [cursor=pointer]
+  - main [ref=f1e20]:
+    - generic [ref=f1e21]:
+      - generic [ref=f1e22]:
+        - generic [ref=f1e23]:
+          - paragraph [ref=f1e24]: Quản lý nghỉ phép
+          - generic [ref=f1e25]:
+            - heading "Đợt nghỉ & trình ký" [level=2] [ref=f1e26]
+            - combobox [ref=f1e27]:
+              - option "Năm 2025"
+              - option "Năm 2026" [selected]
+              - option "Năm 2027"
+        - button "+ Tạo đợt nghỉ" [ref=f1e28] [cursor=pointer]
+      - generic "Tổng quan các đợt nghỉ" [ref=f1e29]:
+        - generic [ref=f1e30]:
+          - strong [ref=f1e31]: "2"
+          - generic [ref=f1e32]: Đợt trong năm
+        - generic [ref=f1e33]:
+          - strong [ref=f1e34]: "12"
+          - generic [ref=f1e35]: Lượt đăng ký
+        - generic [ref=f1e36]:
+          - strong [ref=f1e37]: "1"
+          - generic [ref=f1e38]: Sắp diễn ra
+      - generic [ref=f1e39]:
+        - generic [ref=f1e40]:
+          - button "Đăng ký tranh thủ phép tuần 47 Tạo ngày 2026-11-24 · 6 lượt đăng ký Đã kết thúc" [ref=f1e41] [cursor=pointer]:
+            - generic [ref=f1e43]:
+              - generic [ref=f1e44]: Đăng ký tranh thủ phép tuần 47
+              - generic [ref=f1e45]: Tạo ngày 2026-11-24 · 6 lượt đăng ký
+            - generic [ref=f1e46]: Đã kết thúc
+            - generic [aria-hidden] [ref=f1e47]: →
+          - 'button "Xóa đợt: Đăng ký tranh thủ phép tuần 47" [ref=f1e48] [cursor=pointer]': ×
+        - generic [ref=f1e49]:
+          - button "Đăng ký tranh thủ phép tuần 48 Tạo ngày 2026-11-24 · 6 lượt đăng ký Sắp diễn ra" [ref=f1e50] [cursor=pointer]:
+            - generic [ref=f1e52]:
+              - generic [ref=f1e53]: Đăng ký tranh thủ phép tuần 48
+              - generic [ref=f1e54]: Tạo ngày 2026-11-24 · 6 lượt đăng ký
+            - generic [ref=f1e55]: Sắp diễn ra
+            - generic [aria-hidden] [ref=f1e56]: →
+          - 'button "Xóa đợt: Đăng ký tranh thủ phép tuần 48" [ref=f1e57] [cursor=pointer]': ×

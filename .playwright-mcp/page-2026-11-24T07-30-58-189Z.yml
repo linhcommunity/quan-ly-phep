@@ -1,0 +1,44 @@
+- generic [ref=f3e3]:
+  - banner [ref=f3e4]:
+    - generic [ref=f3e5]:
+      - link "Quản lý phép - Trang chủ" [ref=f3e6] [cursor=pointer]:
+        - /url: /
+        - generic [aria-hidden] [ref=f3e7]: HĐ
+        - generic [ref=f3e8]:
+          - generic [ref=f3e9]: HĐ102
+          - generic [ref=f3e10]: Quản lý phép
+      - generic [ref=f3e11]:
+        - generic [ref=f3e12]: Vai trò
+        - combobox "Vai trò" [ref=f3e13]:
+          - option "Quản trị" [selected]
+          - option "Cán bộ tổng hợp"
+          - option "Thủ trưởng · Chỉ xem"
+    - navigation "Điều hướng chính" [ref=f3e14]:
+      - button "Đợt nghỉ" [ref=f3e15] [cursor=pointer]
+      - button "Lịch quân số" [ref=f3e16] [cursor=pointer]
+      - button "Quân nhân" [ref=f3e17] [cursor=pointer]
+      - button "Đơn vị" [ref=f3e18] [cursor=pointer]
+      - button "Cấu hình" [ref=f3e19] [cursor=pointer]
+  - main [ref=f3e20]:
+    - generic [ref=f3e21]:
+      - generic [ref=f3e22]:
+        - generic [ref=f3e23]:
+          - paragraph [ref=f3e24]: Quản lý nghỉ phép
+          - generic [ref=f3e25]:
+            - heading "Đợt nghỉ & trình ký" [level=2] [ref=f3e26]
+            - combobox [ref=f3e27]:
+              - option "Năm 2025"
+              - option "Năm 2026" [selected]
+              - option "Năm 2027"
+        - button "+ Tạo đợt nghỉ" [ref=f3e28] [cursor=pointer]
+      - generic "Tổng quan các đợt nghỉ" [ref=f3e29]:
+        - generic [ref=f3e30]:
+          - strong [ref=f3e31]: —
+          - generic [ref=f3e32]: Đợt trong năm
+        - generic [ref=f3e33]:
+          - strong [ref=f3e34]: —
+          - generic [ref=f3e35]: Lượt đăng ký
+        - generic [ref=f3e36]:
+          - strong [ref=f3e37]: —
+          - generic [ref=f3e38]: Sắp diễn ra
+      - generic [ref=f3e39]: Đang tải danh sách đợt nghỉ…

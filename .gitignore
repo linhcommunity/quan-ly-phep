@@ -1,0 +1,63 @@
+# ========================
+# 1. Môi trường & Bảo mật
+# ========================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ========================
+# 2. Golang
+# ========================
+# File thực thi & build
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/bin/
+/tmp/
+
+# Test & Coverage
+*.test
+*.out
+coverage.txt
+
+# Dependency (bỏ comment dòng dưới nếu bạn KHÔNG muốn đẩy thư mục vendor lên Git)
+# /vendor/
+
+# ========================
+# 3. Node.js / TS / JS
+# ========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# ========================
+# 4. Svelte & SvelteKit
+# ========================
+.svelte-kit/
+/build
+/dist
+/.vercel
+/.netlify
+/.cloudflare
+/package
+
+# ========================
+# 5. Hệ điều hành & IDE
+# ========================
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
